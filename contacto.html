@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+    <div class="logo">
+                <img src="Logotipo.png" alt="Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="inicio.html">Inicio</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>  
+    </header>
+    <section class="contenedor-formulario">
+        <h2>Contacto</h2>
+
+        <form id="formulariocontacto">
+
+            <div class="input-login">
+                <label>Nombre</label>
+                <input type="text" id="nombre" required>
+            </div>
+            
+            <div class="input-login">
+                <label>Correo</label>
+                <input type="email" id="correo" required>
+            </div>
+
+            <div class="input-login">
+                <label>Mensaje</label>
+                <textarea id="mensaje" required></textarea>
+            </div>
+
+            <button type="submit" class="boton-contacto">Enviar</button>
+            <p id="mensaje-contacto" class="mensaje-contacto"></p>
+        </form>
+    </section>
+    <script src="app.js"></script>
+</body>
+</html>
